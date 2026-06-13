@@ -17,6 +17,7 @@
 2. [[Basic & Advanced Usage | Cli Usage]]
 3. [[Configuration]]
 4. [[Feature Overview | Overview]]
+5. [[Images and Videos | Output]]
 
 
 ## 🧠 (mostly) Brain made
