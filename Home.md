@@ -14,7 +14,7 @@
 ## Wiki 
 
 1. [[Installation]]
-2. Basic & Advanced Usage 
+2. [[Basic & Advanced Usage | Cli Usage]]
 3. Configuration
 4. Feature Overview
 
