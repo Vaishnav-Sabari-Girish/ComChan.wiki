@@ -13,7 +13,7 @@
 
 ## Wiki 
 
-1. [Installation](./Introduction.md)
+1. [[Installation]]
 2. Basic & Advanced Usage 
 3. Configuration
 4. Feature Overview
