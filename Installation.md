@@ -16,12 +16,35 @@ cargo install comchan --features ratty
 
 Thanks to [orhun](https://github.com/orhun), `comchan` is now available in the AUR 
 
+There are 2 targets in the AUR for `comchan`
+
+### Without 3D support 
+
 ```bash
 # Using yay
 yay -S comchan
 
 # Using paru
 paru -S comchan
+```
+
+### With 3D support 
+
+```bash
+# Using yay 
+yay -S comchan-ratty
+
+# Using paru 
+paru -S comchan-ratty
+```
+
+## Using `elda`
+
+`comchan` (Without 3D support for now) can also be installed via 
+[`elda`](https://github.com/Mjoyufull/Elda) as follows 
+
+```bash
+elda i https://github.com/Vaishnav-Sabari-Girish/ComChan
 ```
 
 ## From Source
@@ -32,6 +55,9 @@ For the latest development version
 git clone https://github.com/Vaishnav-Sabari-Girish/ComChan.git
 cd ComChan
 
-# Build and install 
+# Build and install  (No 3D)
 cargo install --path .
+
+# Build and Install (With 3D)
+cargo install --path . --features ratty
 ```

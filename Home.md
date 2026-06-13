@@ -29,3 +29,8 @@ rather have some AI generated tests than none at all.
 * **Micro-improvements:** I have used AI as an advisor to improve some bits of
 code here and there. Big refactors or new features are done by my hand though.
 
+<br>
+
+![img](https://brainmade.org/white-logo.svg)
+
+<br>
