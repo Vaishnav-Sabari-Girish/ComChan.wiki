@@ -16,7 +16,7 @@
 1. [[Installation]]
 2. [[Basic & Advanced Usage | Cli Usage]]
 3. [[Configuration]]
-4. Feature Overview
+4. [[Feature Overview | Overview]]
 
 
 ## 🧠 (mostly) Brain made
