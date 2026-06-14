@@ -38,6 +38,27 @@ yay -S comchan-ratty
 paru -S comchan-ratty
 ```
 
+
+### Install the binary 
+
+You can install the binary `comchan-bin` from the AUR 
+
+```bash
+yay -S comchan-bin
+# OR 
+paru -S comchan-bin
+```
+
+You can also use `cargo binstall`
+
+```bash
+cargo binstall comchan
+```
+
+> [!NOTE]
+> The binary is packaged with the `ratty` feature enabled, which means you can install the binary if your machine is unable to compile `comchan` with the `ratty` feature.
+
+
 ## Using `elda`
 
 `comchan` (Without 3D support for now) can also be installed via 
