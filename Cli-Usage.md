@@ -40,9 +40,10 @@ Options:
       --obj <OBJ_FILE>                Path to .obj file
       --braille <BRAILLE>             Select a built-in Braille 3D model (cube, tetrahedron, octahedron) or provide a path to a custom .wrfm file
       --dark                          Exports the plot in Dark Mode
-      --rtt                           View RTT logs directly via a debug probe (bypasses UART)
-      --elf <ELF>                     The Path to the compiled .elf file (Requires --rtt)
-      --chip <CHIP>                   Target chip name for probe-rs (e.g., nRF52840_xxAA) (Requires --rtt)
+      --rtt                           View RTT logs
+      --elf <ELF>                     The Path to the compiled .elf file
+      --chip <CHIP>                   Chip name for probe-rs
+      --ble                           Scan and connect to a BLE device for telemetry streaming
   -h, --help                          Print help
   -V, --version                       Print version
 ```
@@ -143,6 +144,9 @@ Used in conjunction with `--rtt`. Specifies the path to your compiled firmware `
 
 ### `--chip <CHIP>`
 Used in conjunction with `--rtt`. Specifies the exact target MCU name (e.g., `nRF52840_xxAA`) so the underlying `probe-rs` debugger knows how to interface with the hardware.
+
+### `--ble`
+Use when the user wants to connect to a BLE device to view it's logs. It bypasses the serial port detection, making the connection almost instantaneous.
 
 ### `-h, --help`
 Prints the standard help menu with all available flags and options.

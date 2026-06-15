@@ -66,3 +66,7 @@
 ### Replay Mode 
 
 ![replay](./videos/replay.gif)
+
+### BLE 
+
+![ble](./videos/ble.gif)
