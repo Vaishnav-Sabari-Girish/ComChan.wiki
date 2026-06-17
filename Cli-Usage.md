@@ -4,7 +4,7 @@
 
 ## `comchan` flags 
 
-Here are the flags for `comchan` (As of `v0.10.0`). Below the standard help output, you will find a detailed explanation of what each flag does and how it affects your workflow.
+Here are the flags for `comchan` (As of `v0.11.0`). Below the standard help output, you will find a detailed explanation of what each flag does and how it affects your workflow.
 
 ```text
 Blazingly Fast Minimal Serial Monitor with Plotting

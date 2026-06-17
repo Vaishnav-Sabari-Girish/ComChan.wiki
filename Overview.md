@@ -27,6 +27,12 @@ When paired with an ELF binary, `comchan` parses and decompresses `defmt` messag
 
 ---
 
+## Wireless log viewer (BLE)
+
+Bypass physical UART check directly. By utilizing `btleplug` and the `inquire` crates, `comchan` allows users to select the BLE device they want to connect to and then stream BLE logs directly in the terminal. This serves as an alternative to GUI tools like nRF Connect.
+
+---
+
 ## Real-Time Visual Analytics
 
 ### Terminal-Based 2D Plotter
