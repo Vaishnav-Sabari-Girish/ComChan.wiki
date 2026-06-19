@@ -13,7 +13,7 @@ Usage: comchan [OPTIONS]
 
 Options:
       --completions <COMPLETIONS>     Generate Shell completions [possible values: bash, zsh, fish, elvish, power-shell, nu]
-  -p, --port <PORT>                   Serial port to connect to
+  -p, --port <PORT>                   Serial port(s) to connect to
   -r, --baud <BAUD>                   Baud Rate of the Serial Monitor
   -d, --data-bits <DATA_BITS>         
   -s, --stop-bits <STOP_BITS>         
@@ -57,6 +57,12 @@ Generates native tab-autocomplete scripts for your preferred shell. Supported sh
 
 ### `-p, --port <PORT>`
 Specifies the exact physical or virtual serial port you want to connect to. On Linux/macOS, this usually looks like `/dev/ttyUSB0` or `/dev/ttyACM0`. On Windows, it will be a COM port like `COM3`. 
+
+As of [`v0.12.0`](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/tag/v0.12.0), you can now view the output of 2 ports side-by-side
+
+```bash
+comchan --p /dev/ttyACM0 /dev/ttyACM1 -r 115200
+```
 
 ### `-r, --baud <BAUD>`
 Sets the communication speed (baud rate) of the serial monitor. This must exactly match the baud rate configured on your connected embedded device (e.g., `9600`, `115200`). If omitted, `comchan` generally defaults to 9600.

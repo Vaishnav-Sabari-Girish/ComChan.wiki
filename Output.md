@@ -70,3 +70,7 @@
 ### BLE 
 
 ![ble](./videos/ble.gif)
+
+### Side-by-side mode 
+
+![sbs](./videos/side.gif)

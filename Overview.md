@@ -9,6 +9,10 @@
 ### Bi-Directional Serial Monitoring
 Read incoming serial data seamlessly and send commands back to your device. It provides a lightweight, blazingly fast interface that doesn't drag down system performance, ensuring you never drop frames even at high baud rates.
 
+### Side-by-side serial logs viewer
+
+Read the serial logs of 2 microcontrollers simultaneously using the dual-monitor mode. Pass both the serial port values and view 2 serial logs side-by-side.
+
 ### Auto-Detect Serial Ports
 Stop hunting through `/dev/` or Device Manager. With the auto-detection engine, `comchan` dynamically scans your system bus to identify and instantly attach to connected USB serial bridges.
 
