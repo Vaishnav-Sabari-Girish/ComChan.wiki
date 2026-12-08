@@ -8,17 +8,14 @@ ComChan can be installed in many ways
 # Standard installation (CPU Braille Engine)
 cargo install comchan
 
-# Installation with Hardware-Accelerated 3D support (Ratty Terminal)
-cargo install comchan --features ratty
+# Installation with Hardware-Accelerated 3D support (Ratty Terminal), BLE and Scripting
+cargo install comchan --all-features
 ```
 
 ## AUR 
 
 Thanks to [orhun](https://github.com/orhun), `comchan` is now available in the AUR 
 
-There are 2 targets in the AUR for `comchan`
-
-### Without 3D support 
 
 ```bash
 # Using yay
@@ -28,16 +25,11 @@ yay -S comchan
 paru -S comchan
 ```
 
-### With 3D support 
+> [!IMPORTANT]
+> The ComChan AUR package staring from `v0.16.0` will now compile all the features, so if in case your system may not be able to compile all the features, please use the binary instead.
 
-```bash
-# Using yay 
-yay -S comchan-ratty
-
-# Using paru 
-paru -S comchan-ratty
-```
-
+> [!IMPORTANT]
+> To install with specific features, please use `cargo install comchan` instead.
 
 ### Install the binary 
 
@@ -56,7 +48,7 @@ cargo binstall comchan
 ```
 
 > [!NOTE]
-> The binary is packaged with the `ratty` feature enabled, which means you can install the binary if your machine is unable to compile `comchan` with the `ratty` feature.
+> The binary is packaged with the `ratty`, BLE and Scripting feature enabled, which means you can install the binary if your machine is unable to compile `comchan` with all the features.
 
 
 ## Using `elda`
@@ -76,9 +68,9 @@ For the latest development version
 git clone https://github.com/Vaishnav-Sabari-Girish/ComChan.git
 cd ComChan
 
-# Build and install  (No 3D)
+# Build and install  (No extra features (3D, BLE and scripting))
 cargo install --path .
 
-# Build and Install (With 3D)
-cargo install --path . --features ratty
+# Build and Install (With all features)
+cargo install --path . --all-features
 ```

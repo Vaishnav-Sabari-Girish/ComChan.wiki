@@ -89,3 +89,6 @@ Maintained shell generation capabilities ensure that you can build native tab-co
 
 ### Hardware Simulation Mode
 Test out plotting layouts, verify `.obj` alignments, or preview CSV outputs without touching physical electronics. Simulation mode spins up mock numeric sine waves to keep development moving even when your test hardware isn't on your desk.
+
+### Rhai Scripting
+As of `v0.16.0` `comchan` now has [Rhai](https://rhai.rs) support allowing users to parse `comchan` output for automation, value transformation and to send replies without needing to recompile. Scripting support requires enabling of the `rhai` feature.

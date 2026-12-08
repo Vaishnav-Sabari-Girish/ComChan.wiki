@@ -4,7 +4,7 @@
 
 ## `comchan` flags 
 
-Here are the flags for `comchan` (As of `v0.11.0`). Below the standard help output, you will find a detailed explanation of what each flag does and how it affects your workflow.
+Here are the flags for `comchan` (As of `v0.16.0`). Below the standard help output, you will find a detailed explanation of what each flag does and how it affects your workflow.
 
 ```text
 Blazingly Fast Minimal Serial Monitor with Plotting
@@ -13,7 +13,7 @@ Usage: comchan [OPTIONS]
 
 Options:
       --completions <COMPLETIONS>     Generate Shell completions [possible values: bash, zsh, fish, elvish, power-shell, nu]
-  -p, --port <PORT>                   Serial port(s) to connect to
+  -p, --port <PORT>...                Serial port(s) to connect to
   -r, --baud <BAUD>                   Baud Rate of the Serial Monitor
   -d, --data-bits <DATA_BITS>         
   -s, --stop-bits <STOP_BITS>         
@@ -26,6 +26,7 @@ Options:
       --auto                          Auto-detect USB serial port
   -v, --verbose                       
       --plot                          Launch the serial plotter
+      --tui                           Launch the serial monitor in a scrollable TUI
       --plot-points <PLOT_POINTS>     
   -c, --config <CONFIG_FILE>          Path to config file
       --generate-config               
@@ -39,11 +40,13 @@ Options:
       --hex-pretty                    Display incoming serial data in a clean, buffered hex-dump format
       --obj <OBJ_FILE>                Path to .obj file
       --braille <BRAILLE>             Select a built-in Braille 3D model (cube, tetrahedron, octahedron) or provide a path to a custom .wrfm file
+      --chart <TYPE>                  2D chart type for the plotter: line (default), bar, scatter, hist
       --dark                          Exports the plot in Dark Mode
       --rtt                           View RTT logs
       --elf <ELF>                     The Path to the compiled .elf file
       --chip <CHIP>                   Chip name for probe-rs
       --ble                           Scan and connect to a BLE device for telemetry streaming
+      --script <SCRIPT>               Path to a script (.rhai) run on every received line
   -h, --help                          Print help
   -V, --version                       Print version
 ```
@@ -159,3 +162,6 @@ Prints the standard help menu with all available flags and options.
 
 ### `-V, --version`
 Prints the current installed version of `comchan`.
+
+### `--script`
+Loads the `.rhai` script to use with the current session.

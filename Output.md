@@ -74,3 +74,7 @@
 ### Side-by-side mode 
 
 ![sbs](./videos/side.gif)
+
+### Scripting 
+
+![script](./videos/scripting.gif)
