@@ -7,7 +7,8 @@
 1. Logging to a file like `*.log`, `*.txt` and `*.csv`
 2. Exporting the plotted data to a `.svg` file
 3. 3D telemetry (requires [ratty](https://github.com/orhun/ratty))
-4. Zephyr Mode for UART shell
+4. Scripting support (Rhai)
+5. Zephyr Mode for UART shell
 
 ...and many more
 
