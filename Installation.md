@@ -12,24 +12,45 @@ cargo install comchan
 cargo install comchan --all-features
 ```
 
-## AUR 
+## From AUR
 
-Thanks to [orhun](https://github.com/orhun), `comchan` is now available in the AUR 
+[![AUR package](https://repology.org/badge/version-for-repo/aur/comchan.svg)](https://repology.org/project/comchan/versions)
 
+For Arch Linux users, ComChan is available in the AUR (thanks to
+[orhun](https://github.com/orhun)!):
 
 ```bash
-# Using yay
+## Using yay
 yay -S comchan
-
-# Using paru
+## Using paru 
 paru -S comchan
 ```
 
 > [!IMPORTANT]
-> The ComChan AUR package staring from `v0.16.0` will now compile all the features, so if in case your system may not be able to compile all the features, please use the binary instead.
+> As of `v0.16.0`, the `comchan-ratty` package has been deleted and the
+> `comchan` package itself enables all the features when installing.
+
 
 > [!IMPORTANT]
 > To install with specific features, please use `cargo install comchan` instead.
+
+
+## Fedora COPR
+
+[![Copr build status](https://copr.fedorainfracloud.org/coprs/vaishnavs/ComChan/package/comchan/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/vaishnavs/ComChan/package/comchan/)
+
+ComChan is now available in the Fedora COPR repository. Install it using the
+below steps
+
+```bash
+sudo dnf copr enable vaishnavs/comchan
+sudo dnf install comchan
+```
+
+> [!WARNING]
+> The COPR build enables the `ble` and `rhai` features. The ratty feature is not
+> included; install with `cargo install comchan --all-features` if you need it.
+
 
 ### Install the binary 
 
